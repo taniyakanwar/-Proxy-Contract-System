@@ -1,0 +1,18 @@
+---
+id: 0
+name: Testnet deployment
+network: testnet
+stacks-node: "https://api.testnet.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoind.testnet.stacks.co:18332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: ProxyContractSystem
+            expected-sender: STV63KYAFFGAXH2S4H59F8M2S32VJH40GYG52CT9
+            cost: 51540
+            path: "contracts\\ProxyContractSystem.clar"
+            anchor-block-only: true
+            clarity-version: 3
+      epoch: "3.2"
